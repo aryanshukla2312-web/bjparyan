@@ -1,0 +1,1432 @@
+﻿<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="आर्यन शुक्ला - आईटी संयोजक, भारतीय जनता पार्टी, कौशलपुरी मंडल, कानपुर"/>
+<meta name="keywords" content="आर्यन शुक्ला, BJP, भाजपा, IT संयोजक, उत्तर प्रदेश, डिजिटल भारत"/>
+<title>आर्यन शुक्ला | आईटी संयोजक • भाजपा</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --s1:#FF6B00;--s2:#FF8C00;--s3:#FFA500;
+  --gold:#D4AF37;--gold2:#FFD700;
+  --navy:#0A1628;--navy2:#0D1F3C;--navy3:#162447;
+  --white:#fff;--cream:#FFF8F0;
+  --text:#e8e8f0;--muted:rgba(255,255,255,0.55);
+  --grad:linear-gradient(135deg,#FF6B00,#FF8C00,#D4AF37);
+  --grad2:linear-gradient(135deg,#0A1628,#162447);
+  --glass:rgba(255,255,255,0.06);
+  --gb:rgba(255,255,255,0.12);
+  --r:16px;--nh:72px;
+}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{cursor:pointer;font-family:inherit;border:none;outline:none}
+.hindi{font-family:'Tiro Devanagari Hindi','Inter',sans-serif}
+/* PROGRESS */
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--grad);z-index:9999;width:0;transition:width .1s}
+</style>
+<style>
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;height:var(--nh);z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:0 5%;transition:all .3s}
+nav.scrolled{background:rgba(10,22,40,0.96);backdrop-filter:blur(20px);box-shadow:0 2px 30px rgba(0,0,0,.5)}
+.nav-brand{display:flex;align-items:center;gap:.8rem}
+.lotus-icon{width:46px;height:46px;background:var(--grad);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 4px 16px rgba(255,107,0,.4);animation:lotusGlow 3s ease-in-out infinite alternate}
+@keyframes lotusGlow{from{box-shadow:0 4px 16px rgba(255,107,0,.4)}to{box-shadow:0 4px 28px rgba(255,107,0,.8)}}
+.brand-text{line-height:1.2}
+.brand-name{font-size:1.1rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-family:'Tiro Devanagari Hindi',serif}
+.brand-post{font-size:.65rem;color:rgba(255,255,255,.5);letter-spacing:.06em}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;font-weight:500;color:rgba(255,255,255,.7);transition:color .2s;font-family:'Tiro Devanagari Hindi',serif}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:.7rem}
+.nav-join{background:var(--grad);color:#fff;padding:.5rem 1.2rem;border-radius:999px;font-size:.78rem;font-weight:700;box-shadow:0 4px 14px rgba(255,107,0,.4);transition:all .2s;font-family:'Tiro Devanagari Hindi',serif}
+.nav-join:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(255,107,0,.55)}
+#dark-btn{background:var(--glass);border:1px solid var(--gb);color:var(--text);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:all .2s}
+#dark-btn:hover{background:var(--s1);color:#fff}
+.ham{display:none;flex-direction:column;gap:5px;background:none;padding:4px}
+.ham span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.mob-nav{display:none;position:fixed;top:var(--nh);left:0;right:0;background:rgba(10,22,40,.98);padding:1.5rem 5%;flex-direction:column;gap:.9rem;border-bottom:1px solid rgba(255,107,0,.2);z-index:999;backdrop-filter:blur(20px)}
+.mob-nav.open{display:flex}
+.mob-nav a{font-size:.95rem;color:rgba(255,255,255,.75);padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.06);font-family:'Tiro Devanagari Hindi',serif}
+/* BACK TOP & WA */
+#top-btn{position:fixed;bottom:5.5rem;right:1.5rem;width:44px;height:44px;border-radius:50%;background:var(--grad);color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:all .3s;z-index:997;box-shadow:0 4px 16px rgba(255,107,0,.4)}
+#top-btn.show{opacity:1;pointer-events:all}
+#top-btn:hover{transform:translateY(-4px)}
+.wa-btn{position:fixed;bottom:1.5rem;right:1.5rem;width:52px;height:52px;border-radius:50%;background:#25d366;color:#fff;font-size:1.4rem;display:flex;align-items:center;justify-content:center;z-index:997;box-shadow:0 4px 20px rgba(37,211,102,.5);animation:waPulse 2.5s infinite}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.5)}50%{box-shadow:0 4px 40px rgba(37,211,102,.85)}}
+.wa-btn:hover{transform:scale(1.1)}
+/* SECTION */
+section{padding:100px 5%}
+.sec-tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.2);padding:.3rem .9rem;border-radius:999px;margin-bottom:.8rem;font-family:'Inter',sans-serif}
+.sec-h{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;line-height:1.3;margin-bottom:.5rem}
+.sec-h span{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sec-p{color:var(--muted);font-size:.93rem;max-width:560px;margin-bottom:2.5rem;font-family:'Tiro Devanagari Hindi',serif}
+.center{text-align:center}.center .sec-p{margin:0 auto 2.5rem}
+.divider{width:70px;height:3px;background:var(--grad);border-radius:999px;margin:.6rem 0 1.4rem}
+.center .divider{margin:.6rem auto 1.4rem}
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .75s ease,transform .75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+/* TICKER */
+.ticker{background:rgba(255,107,0,.1);border-top:1px solid rgba(255,107,0,.2);border-bottom:1px solid rgba(255,107,0,.2);padding:.55rem 0;overflow:hidden;position:relative}
+.ticker-lbl{position:absolute;left:0;top:0;bottom:0;background:var(--grad);padding:0 1rem;display:flex;align-items:center;font-size:.7rem;font-weight:800;letter-spacing:.1em;z-index:1;white-space:nowrap;font-family:'Inter',sans-serif}
+.ticker-inner{display:flex;animation:tick 35s linear infinite;padding-left:160px}
+.ticker-inner span{white-space:nowrap;padding:0 2.5rem;font-size:.8rem;color:rgba(255,255,255,.75);font-family:'Tiro Devanagari Hindi',serif}
+.ticker-inner span i{color:var(--gold);margin-right:.3rem}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+</style>
+<style>
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:var(--nh);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,22,40,.97) 0%,rgba(10,22,40,.75) 55%,rgba(255,107,0,.12) 100%)}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.18}
+.hero-particles{position:absolute;inset:0;z-index:1;overflow:hidden}
+.pt{position:absolute;border-radius:50%;animation:ptFloat linear infinite;opacity:.5}
+@keyframes ptFloat{0%{transform:translateY(110vh);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translateY(-80px);opacity:0}}
+/* India map SVG bg */
+.india-map-bg{position:absolute;right:2%;top:50%;transform:translateY(-50%);width:420px;opacity:.06;z-index:1;pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:3rem;width:100%;max-width:1280px;margin:0 auto;flex-wrap:wrap}
+.hero-text{flex:1;min-width:300px}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,107,0,.15);border:1px solid rgba(255,107,0,.3);padding:.38rem 1rem;border-radius:999px;font-size:.75rem;font-weight:600;color:var(--s2);margin-bottom:1.2rem;letter-spacing:.05em;font-family:'Tiro Devanagari Hindi',serif}
+.hero-h1{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(2rem,5.5vw,4rem);font-weight:700;line-height:1.2;margin-bottom:.7rem}
+.hero-h1 .l1{display:block;color:#fff}
+.hero-h1 .l2{display:block;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:clamp(.9rem,1.8vw,1.1rem);color:rgba(255,255,255,.65);max-width:500px;margin-bottom:.7rem;line-height:1.8;font-family:'Tiro Devanagari Hindi',serif}
+.hero-slogan{font-size:.95rem;color:var(--gold);font-weight:600;margin-bottom:2rem;font-family:'Tiro Devanagari Hindi',serif}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-s{background:var(--grad);color:#fff;padding:.8rem 1.8rem;border-radius:999px;font-weight:700;font-size:.85rem;box-shadow:0 6px 22px rgba(255,107,0,.4);transition:all .2s;display:inline-flex;align-items:center;gap:.45rem;font-family:'Tiro Devanagari Hindi',serif}
+.btn-s:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(255,107,0,.55)}
+.btn-g{background:transparent;color:var(--gold);padding:.8rem 1.8rem;border-radius:999px;font-weight:700;font-size:.85rem;border:1.5px solid var(--gold);transition:all .2s;display:inline-flex;align-items:center;gap:.45rem;font-family:'Tiro Devanagari Hindi',serif}
+.btn-g:hover{background:var(--gold);color:var(--navy);transform:translateY(-3px)}
+.btn-w{background:transparent;color:#fff;padding:.8rem 1.8rem;border-radius:999px;font-weight:700;font-size:.85rem;border:1.5px solid rgba(255,255,255,.25);transition:all .2s;display:inline-flex;align-items:center;gap:.45rem;font-family:'Tiro Devanagari Hindi',serif}
+.btn-w:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hs{text-align:center}
+.hs-n{font-size:1.9rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;font-family:'Inter',sans-serif}
+.hs-l{font-size:.68rem;color:rgba(255,255,255,.45);letter-spacing:.08em;text-transform:uppercase;margin-top:.2rem;font-family:'Tiro Devanagari Hindi',serif}
+/* hero image */
+.hero-img-wrap{flex-shrink:0;position:relative}
+.ring1{position:absolute;inset:-10px;border-radius:24px;background:conic-gradient(var(--s1),var(--gold),var(--s1));animation:spin 7s linear infinite;z-index:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring2{position:absolute;inset:-4px;border-radius:20px;background:var(--navy);z-index:1}
+.hero-photo{width:280px;height:350px;border-radius:20px;object-fit:cover;object-position:top;position:relative;z-index:2;border:4px solid var(--navy);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.hero-lotus{position:absolute;bottom:-8px;right:-8px;z-index:3;background:var(--grad);border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 4px 16px rgba(255,107,0,.5)}
+/* tricolor strip */
+.tricolor{display:flex;height:4px;border-radius:999px;overflow:hidden;width:200px;margin-top:1.5rem}
+.tc-s{flex:1;background:#FF9933}
+.tc-w{flex:1;background:#fff}
+.tc-g{flex:1;background:#138808}
+</style>
+<style>
+/* ABOUT */
+#about{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:center}
+.about-img{width:100%;border-radius:var(--r);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.about-badge{position:absolute;bottom:-18px;right:-18px;background:var(--grad);color:#fff;padding:.9rem 1.2rem;border-radius:var(--r);font-weight:900;font-size:1.1rem;text-align:center;line-height:1.3;box-shadow:0 8px 24px rgba(255,107,0,.4);font-family:'Tiro Devanagari Hindi',serif}
+.about-badge small{display:block;font-size:.65rem;font-weight:500;opacity:.9}
+.about-wrap{position:relative}
+.about-text p{color:var(--muted);margin-bottom:.9rem;font-size:.92rem;line-height:1.8;font-family:'Tiro Devanagari Hindi',serif}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.4rem}
+.ic{background:var(--glass);border:1px solid var(--gb);border-radius:12px;padding:1rem;transition:all .2s}
+.ic:hover{border-color:rgba(255,107,0,.4);transform:translateY(-3px)}
+.ic i{color:var(--s1);font-size:1.1rem;margin-bottom:.4rem}
+.ic h4{font-size:.82rem;font-weight:700;margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif}
+.ic p{font-size:.73rem;color:var(--muted);margin:0;font-family:'Tiro Devanagari Hindi',serif}
+/* SANKALP */
+#sankalp{background:var(--navy2)}
+.sk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.sk-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.7rem;transition:all .3s;position:relative;overflow:hidden}
+.sk-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.sk-card:hover::before{transform:scaleX(1)}
+.sk-card:hover{border-color:rgba(255,107,0,.3);transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.sk-icon{width:52px;height:52px;border-radius:14px;background:rgba(255,107,0,.1);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--s1);margin-bottom:1.1rem}
+.sk-card h3{font-size:.95rem;font-weight:700;margin-bottom:.45rem;font-family:'Tiro Devanagari Hindi',serif}
+.sk-card p{font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif}
+/* UPLABDHIYAN */
+#uplabdhiyan{background:linear-gradient(135deg,var(--navy) 0%,var(--navy3) 100%)}
+.ach-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.4rem;margin-bottom:3rem}
+.ach-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.7rem;text-align:center;transition:all .3s}
+.ach-card:hover{border-color:rgba(212,175,55,.4);transform:translateY(-6px);box-shadow:0 16px 40px rgba(212,175,55,.1)}
+.ach-n{font-size:2.5rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;font-family:'Inter',sans-serif}
+.ach-l{font-size:.75rem;color:var(--muted);margin-top:.4rem;font-family:'Tiro Devanagari Hindi',serif}
+/* TIMELINE */
+.tl{position:relative;padding-left:2.2rem;max-width:780px;margin:0 auto}
+.tl::before{content:'';position:absolute;left:.5rem;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--s1),var(--gold))}
+.tl-item{position:relative;margin-bottom:2.2rem}
+.tl-item::before{content:'';position:absolute;left:-1.85rem;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px rgba(255,107,0,.2),0 0 14px rgba(255,107,0,.4)}
+.tl-yr{font-size:.72rem;font-weight:700;color:var(--gold);letter-spacing:.08em;margin-bottom:.3rem;font-family:'Inter',sans-serif}
+.tl-card{background:var(--glass);border:1px solid var(--gb);border-radius:12px;padding:1.1rem 1.3rem;transition:all .2s}
+.tl-card:hover{border-color:rgba(255,107,0,.3);transform:translateX(6px)}
+.tl-card h4{font-size:.92rem;font-weight:700;margin-bottom:.25rem;font-family:'Tiro Devanagari Hindi',serif}
+.tl-card p{font-size:.8rem;color:var(--muted);font-family:'Tiro Devanagari Hindi',serif}
+/* GALLERY */
+#gallery{background:var(--navy2)}
+.gal-grid{columns:3;gap:1rem;column-gap:1rem}
+.gal-item{break-inside:avoid;margin-bottom:1rem;border-radius:12px;overflow:hidden;position:relative;cursor:pointer}
+.gal-item img{width:100%;display:block;transition:transform .4s}
+.gal-item:hover img{transform:scale(1.06)}
+.gal-ov{position:absolute;inset:0;background:rgba(255,107,0,.7);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;font-size:1.4rem}
+.gal-item:hover .gal-ov{opacity:1}
+/* NEWS */
+#news{background:var(--navy)}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.6rem}
+.news-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);overflow:hidden;transition:all .3s}
+.news-card:hover{transform:translateY(-7px);box-shadow:0 18px 45px rgba(0,0,0,.5);border-color:rgba(255,107,0,.3)}
+.news-thumb{aspect-ratio:16/9;overflow:hidden}
+.news-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.news-card:hover .news-thumb img{transform:scale(1.07)}
+.news-body{padding:1.3rem}
+.news-cat{font-size:.68rem;font-weight:700;color:var(--s1);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.4rem;font-family:'Inter',sans-serif}
+.news-title{font-size:.95rem;font-weight:700;margin-bottom:.35rem;font-family:'Tiro Devanagari Hindi',serif}
+.news-desc{font-size:.8rem;color:var(--muted);line-height:1.6;font-family:'Tiro Devanagari Hindi',serif}
+.news-date{font-size:.72rem;color:var(--gold);margin-top:.7rem;font-family:'Inter',sans-serif}
+/* VIDEO */
+#videos{background:var(--navy2)}
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.6rem}
+.vid-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);overflow:hidden;transition:all .3s;cursor:pointer}
+.vid-card:hover{transform:translateY(-6px);border-color:rgba(255,107,0,.3)}
+.vid-thumb{aspect-ratio:16/9;position:relative;overflow:hidden}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.vid-card:hover .vid-thumb img{transform:scale(1.06)}
+.vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.4)}
+.vid-play-btn{width:56px;height:56px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:#fff;box-shadow:0 4px 20px rgba(255,107,0,.5);transition:transform .2s}
+.vid-card:hover .vid-play-btn{transform:scale(1.15)}
+.vid-body{padding:1.1rem}
+.vid-title{font-size:.9rem;font-weight:700;font-family:'Tiro Devanagari Hindi',serif}
+.vid-date{font-size:.72rem;color:var(--muted);margin-top:.3rem;font-family:'Inter',sans-serif}
+</style>
+<style>
+/* VOLUNTEER FORM */
+#volunteer{background:linear-gradient(135deg,var(--navy) 0%,var(--navy3) 100%)}
+.vol-wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem;align-items:start}
+.vol-info h3{font-size:1.2rem;font-weight:800;margin-bottom:.8rem;font-family:'Tiro Devanagari Hindi',serif}
+.vol-info p{color:var(--muted);font-size:.88rem;margin-bottom:1.6rem;font-family:'Tiro Devanagari Hindi',serif}
+.vol-point{display:flex;align-items:center;gap:.8rem;margin-bottom:.9rem}
+.vol-point i{color:var(--s1);font-size:1rem;flex-shrink:0}
+.vol-point span{font-size:.85rem;color:var(--muted);font-family:'Tiro Devanagari Hindi',serif}
+.v-form{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:2rem}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{margin-bottom:1rem}
+.fg label{display:block;font-size:.76rem;font-weight:600;color:rgba(255,255,255,.5);margin-bottom:.32rem;font-family:'Tiro Devanagari Hindi',serif}
+.fg input,.fg textarea,.fg select{width:100%;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.1);border-radius:10px;padding:.7rem 1rem;color:#fff;font-family:'Tiro Devanagari Hindi',serif;font-size:.86rem;transition:border .2s;resize:none}
+.fg input:focus,.fg textarea:focus,.fg select:focus{outline:none;border-color:var(--s1);box-shadow:0 0 0 3px rgba(255,107,0,.15)}
+.fg select option{background:var(--navy2);color:#fff}
+.fg textarea{height:100px}
+.btn-sub{width:100%;background:var(--grad);color:#fff;padding:.88rem;border-radius:10px;font-weight:700;font-size:.9rem;box-shadow:0 4px 20px rgba(255,107,0,.35);transition:all .2s;font-family:'Tiro Devanagari Hindi',serif}
+.btn-sub:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(255,107,0,.5)}
+/* JANTA KI AWAZ */
+#awaz{background:var(--navy2)}
+.awaz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.awaz-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.7rem;transition:all .3s;position:relative}
+.awaz-card::before{content:'\201C';position:absolute;top:.8rem;right:1.2rem;font-size:3.5rem;color:rgba(255,107,0,.12);font-family:serif;line-height:1}
+.awaz-card:hover{border-color:rgba(255,107,0,.3);transform:translateY(-4px)}
+.awaz-stars{color:var(--gold);font-size:.82rem;margin-bottom:.7rem}
+.awaz-text{font-size:.85rem;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:1.1rem;font-style:italic;font-family:'Tiro Devanagari Hindi',serif}
+.awaz-author{display:flex;align-items:center;gap:.7rem}
+.awaz-av{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--s1)}
+.awaz-name{font-size:.85rem;font-weight:700;font-family:'Tiro Devanagari Hindi',serif}
+.awaz-loc{font-size:.72rem;color:var(--muted);font-family:'Tiro Devanagari Hindi',serif}
+/* EVENTS */
+#events{background:var(--navy)}
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.4rem}
+.ev-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;display:flex;gap:1.1rem;align-items:flex-start;transition:all .3s}
+.ev-card:hover{border-color:rgba(255,107,0,.3);transform:translateY(-4px)}
+.ev-date{background:var(--grad);border-radius:12px;padding:.7rem .9rem;text-align:center;flex-shrink:0;min-width:56px}
+.ev-day{font-size:1.7rem;font-weight:900;line-height:1;color:#fff;font-family:'Inter',sans-serif}
+.ev-mon{font-size:.6rem;font-weight:700;color:rgba(255,255,255,.85);text-transform:uppercase;letter-spacing:.08em;font-family:'Inter',sans-serif}
+.ev-info h4{font-size:.9rem;font-weight:700;margin-bottom:.25rem;font-family:'Tiro Devanagari Hindi',serif}
+.ev-info p{font-size:.78rem;color:var(--muted);margin-bottom:.4rem;font-family:'Tiro Devanagari Hindi',serif}
+.ev-loc{font-size:.72rem;color:var(--gold);display:flex;align-items:center;gap:.3rem;font-family:'Tiro Devanagari Hindi',serif}
+/* COUNTDOWN */
+.cd-wrap{background:linear-gradient(135deg,rgba(255,107,0,.1),rgba(212,175,55,.1));border:1px solid rgba(255,107,0,.2);border-radius:var(--r);padding:1.8rem;text-align:center;margin-bottom:2.5rem}
+.cd-title{font-size:.82rem;color:var(--muted);margin-bottom:.9rem;letter-spacing:.08em;text-transform:uppercase;font-family:'Tiro Devanagari Hindi',serif}
+.cd-boxes{display:flex;justify-content:center;gap:1.4rem;flex-wrap:wrap}
+.cd-box{text-align:center}
+.cd-n{font-size:2.3rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;font-family:'Inter',sans-serif}
+.cd-l{font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem;font-family:'Tiro Devanagari Hindi',serif}
+/* SOCIAL */
+#social{background:var(--navy2)}
+.soc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1.2rem}
+.soc-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.8rem;text-align:center;transition:all .3s;cursor:pointer}
+.soc-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.soc-card i{font-size:2rem;margin-bottom:.8rem;display:block}
+.soc-card h4{font-size:.88rem;font-weight:700;margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif}
+.soc-card p{font-size:.75rem;color:var(--muted);font-family:'Inter',sans-serif}
+.soc-fb{border-color:rgba(24,119,242,.3)}.soc-fb:hover{border-color:#1877f2;background:rgba(24,119,242,.1)}.soc-fb i{color:#1877f2}
+.soc-ig{border-color:rgba(225,48,108,.3)}.soc-ig:hover{border-color:#e1306c;background:rgba(225,48,108,.1)}.soc-ig i{color:#e1306c}
+.soc-tw{border-color:rgba(29,161,242,.3)}.soc-tw:hover{border-color:#1da1f2;background:rgba(29,161,242,.1)}.soc-tw i{color:#1da1f2}
+.soc-yt{border-color:rgba(255,0,0,.3)}.soc-yt:hover{border-color:#ff0000;background:rgba(255,0,0,.1)}.soc-yt i{color:#ff0000}
+.soc-wa{border-color:rgba(37,211,102,.3)}.soc-wa:hover{border-color:#25d366;background:rgba(37,211,102,.1)}.soc-wa i{color:#25d366}
+/* CONTACT */
+#contact{background:var(--navy)}
+.con-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem;align-items:start}
+.con-info h3{font-size:1.1rem;font-weight:800;margin-bottom:.7rem;font-family:'Tiro Devanagari Hindi',serif}
+.con-info p{color:var(--muted);font-size:.87rem;margin-bottom:1.6rem;font-family:'Tiro Devanagari Hindi',serif}
+.ci{display:flex;align-items:center;gap:.85rem;margin-bottom:1rem}
+.ci-icon{width:42px;height:42px;border-radius:12px;background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.2);display:flex;align-items:center;justify-content:center;color:var(--s1);font-size:.9rem;flex-shrink:0}
+.ci h5{font-size:.72rem;color:var(--muted);margin-bottom:.1rem;font-family:'Tiro Devanagari Hindi',serif}
+.ci p{font-size:.85rem;font-weight:600;font-family:'Tiro Devanagari Hindi',serif}
+.con-soc{display:flex;gap:.6rem;margin-top:1.6rem}
+.con-soc a{width:40px;height:40px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem;transition:all .2s}
+.con-soc a:hover{background:var(--s1);color:#fff;border-color:var(--s1);transform:translateY(-3px)}
+/* FOOTER */
+footer{background:var(--navy);border-top:1px solid rgba(255,107,0,.15);padding:3rem 5% 1.5rem}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.5rem;margin-bottom:2.5rem}
+.fb p{font-size:.8rem;color:rgba(255,255,255,.4);margin-top:.7rem;line-height:1.7;max-width:240px;font-family:'Tiro Devanagari Hindi',serif}
+.fc h4{font-size:.78rem;font-weight:700;color:var(--gold);margin-bottom:.9rem;letter-spacing:.06em;text-transform:uppercase;font-family:'Inter',sans-serif}
+.fc ul li{margin-bottom:.45rem}
+.fc ul li a{font-size:.78rem;color:rgba(255,255,255,.4);transition:color .2s;font-family:'Tiro Devanagari Hindi',serif}
+.fc ul li a:hover{color:var(--s1)}
+.fb-bot{border-top:1px solid rgba(255,255,255,.06);padding-top:1.4rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.fb-bot p{font-size:.75rem;color:rgba(255,255,255,.3);font-family:'Tiro Devanagari Hindi',serif}
+.flag-strip{display:flex;height:18px;border-radius:4px;overflow:hidden}
+.fs{width:28px}.fs1{background:#FF9933}.fs2{background:#fff}.fs3{background:#138808}
+/* RESPONSIVE */
+@media(max-width:1024px){.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){
+  .hero-inner{flex-direction:column-reverse;text-align:center}
+  .hero-sub,.hero-slogan{margin:0 auto .7rem}
+  .hero-btns,.hero-stats,.tricolor{justify-content:center}
+  .hero-photo{width:210px;height:210px}
+  .about-grid{grid-template-columns:1fr}
+  .about-badge{right:0}
+  .vol-wrap{grid-template-columns:1fr}
+  .con-grid{grid-template-columns:1fr}
+  .gal-grid{columns:2}
+}
+@media(max-width:640px){
+  section{padding:70px 4%}
+  nav{padding:0 4%}
+  .nav-links{display:none}
+  .ham{display:flex}
+  .fr{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr}
+  .gal-grid{columns:1}
+  footer{padding:2rem 4% 1rem}
+}
+</style>
+
+<div id="prog"></div>
+<!-- NAVBAR -->
+<nav id="nav">
+  <div class="nav-brand">
+    <div class="lotus-icon">
+        <img src="bjpimage.png" alt="BJP" style="width:100%;height:100%;border-radius:50%;object-fit:cover"/>
+      </div>
+    <div class="brand-text">
+      <div class="brand-name">आर्यन शुक्ला</div>
+      <div class="brand-post">आईटी संयोजक • कौशलपुरी मंडल • भाजपा</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">होम</a></li>
+    <li><a href="#about">परिचय</a></li>
+    <li><a href="#sankalp">संकल्प</a></li>
+    <li><a href="#uplabdhiyan">उपलब्धियां</a></li>
+    <li><a href="#gallery">गैलरी</a></li>
+    <li><a href="#news">समाचार</a></li>
+    <li><a href="#events">कार्यक्रम</a></li>
+    <li><a href="#bjp-calendar">BJP कैलेंडर</a></li>
+    <li><a href="#contact">संपर्क</a></li>
+  </ul>
+  <div class="nav-right">
+    <button id="dark-btn" aria-label="थीम"><i class="fas fa-moon"></i></button>
+    <a href="#volunteer" class="nav-join">जुड़ें</a>
+    <button class="ham" id="ham"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="#hero"        onclick="cm()">होम</a>
+  <a href="#about"       onclick="cm()">परिचय</a>
+  <a href="#sankalp"     onclick="cm()">संकल्प</a>
+  <a href="#uplabdhiyan" onclick="cm()">उपलब्धियां</a>
+  <a href="#gallery"     onclick="cm()">गैलरी</a>
+  <a href="#news"        onclick="cm()">समाचार</a>
+  <a href="#events"      onclick="cm()">कार्यक्रम</a>
+  <a href="#volunteer"   onclick="cm()">स्वयंसेवक</a>
+  <a href="#contact"     onclick="cm()">संपर्क</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="WhatsApp Image 2026-05-21 at 15.55.25.jpeg" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.18"/>
+  </div>
+  <div class="hero-particles" id="pts"></div>
+  <svg class="india-map-bg" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M200 20 L380 120 L360 280 L300 380 L200 480 L100 380 L40 280 L20 120 Z" stroke="#FF6B00" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <circle cx="200" cy="250" r="8" fill="#FF6B00" opacity="0.8"/>
+    <circle cx="150" cy="180" r="4" fill="#D4AF37" opacity="0.6"/>
+    <circle cx="260" cy="200" r="4" fill="#D4AF37" opacity="0.6"/>
+    <circle cx="180" cy="320" r="4" fill="#D4AF37" opacity="0.6"/>
+    <line x1="200" y1="250" x2="150" y2="180" stroke="#FF6B00" stroke-width="0.8" opacity="0.4"/>
+    <line x1="200" y1="250" x2="260" y2="200" stroke="#FF6B00" stroke-width="0.8" opacity="0.4"/>
+    <line x1="200" y1="250" x2="180" y2="320" stroke="#FF6B00" stroke-width="0.8" opacity="0.4"/>
+  </svg>
+  <div class="hero-inner">
+    <div class="hero-text reveal">
+      <div class="hero-badge">🪷 भाजपा | आईटी संयोजक | कौशलपुरी मंडल, कानपुर</div>
+      <h1 class="hero-h1">
+        <span class="l1">राष्ट्र प्रथम • युवा शक्ति</span>
+        <span class="l2">डिजिटल भारत</span>
+      </h1>
+      <p class="hero-sub">समाज सेवा, संगठन मजबूती और डिजिटल भारत के निर्माण हेतु समर्पित।</p>
+      <p class="hero-slogan">🇮🇳 सबका साथ, सबका विकास, सबका विश्वास</p>
+      <div class="hero-btns">
+        <a href="#volunteer" class="btn-s"><i class="fas fa-hands-helping"></i> अभियान से जुड़ें</a>
+        <a href="#contact"   class="btn-g"><i class="fas fa-phone"></i> संपर्क करें</a>
+        <a href="#volunteer" class="btn-w"><i class="fas fa-user-plus"></i> स्वयंसेवक बनें</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs"><div class="hs-n">1.2K</div><div class="hs-l">Facebook फॉलोअर्स</div></div>
+        <div class="hs"><div class="hs-n" data-target="500">0</div><div class="hs-l">बूथ प्रबंधन</div></div>
+        <div class="hs"><div class="hs-n" data-target="100">0</div><div class="hs-l">आईटी प्रशिक्षण</div></div>
+        <div class="hs"><div class="hs-n" data-target="8">0</div><div class="hs-l">वर्षों की सेवा</div></div>
+      </div>
+      <div class="tricolor" style="margin-top:1.5rem"><div class="tc-s"></div><div class="tc-w"></div><div class="tc-g"></div></div>
+    </div>
+    <div class="hero-img-wrap reveal">
+      <div class="ring1"></div>
+      <div class="ring2"></div>
+      <img class="hero-photo" src="WhatsApp Image 2026-05-21 at 15.55.11.jpeg" alt="आर्यन शुक्ला" onerror="this.src='Aryanshukla.jpg'"/>
+      <div class="hero-lotus">🪷</div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-lbl">ताज़ा समाचार</div>
+  <div class="ticker-inner">
+    <span><i class="fas fa-circle"></i> आर्यन शुक्ला ने कानपुर में डिजिटल बूथ प्रबंधन कार्यशाला का आयोजन किया</span>
+    <span><i class="fas fa-circle"></i> युवा आईटी प्रशिक्षण शिविर में 500+ कार्यकर्ताओं ने भाग लिया</span>
+    <span><i class="fas fa-circle"></i> सोशल मीडिया अभियान में 1 लाख+ लोगों तक पहुंच</span>
+    <span><i class="fas fa-circle"></i> भाजपा डिजिटल मिशन के तहत 200 बूथ डिजिटल किए गए</span>
+    <span><i class="fas fa-circle"></i> आर्यन शुक्ला ने कानपुर में डिजिटल बूथ प्रबंधन कार्यशाला का आयोजन किया</span>
+    <span><i class="fas fa-circle"></i> युवा आईटी प्रशिक्षण शिविर में 500+ कार्यकर्ताओं ने भाग लिया</span>
+    <span><i class="fas fa-circle"></i> सोशल मीडिया अभियान में 1 लाख+ लोगों तक पहुंच</span>
+    <span><i class="fas fa-circle"></i> भाजपा डिजिटल मिशन के तहत 200 बूथ डिजिटल किए गए</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="about-grid">
+      <div class="about-wrap reveal">
+        <img class="about-img" src="WhatsApp Image 2026-05-21 at 15.55.16.jpeg" alt="आर्यन शुक्ला"/>
+        <div class="about-badge">8+<small>वर्षों की<br/>सेवा</small></div>
+      </div>
+      <div class="reveal">
+        <span class="sec-tag"><i class="fas fa-user"></i> परिचय</span>
+        <h2 class="sec-h hindi">आर्यन <span>शुक्ला</span></h2>
+        <div class="divider"></div>
+        <p class="hindi">आर्यन शुक्ला भारतीय जनता पार्टी के एक समर्पित युवा नेता हैं जो उत्तर प्रदेश में आईटी संयोजक के रूप में कार्यरत हैं। कानपुर में जन्मे और पले-बढ़े आर्यन जी ने अपनी राजनीतिक यात्रा भाजपा युवा मोर्चा से शुरू की।</p>
+        <p class="hindi">डिजिटल भारत के सपने को साकार करने के लिए वे भाजपा के आईटी सेल को मजबूत करने में अग्रणी भूमिका निभा रहे हैं। उन्होंने सैकड़ों बूथों को डिजिटल बनाया और हजारों कार्यकर्ताओं को प्रशिक्षित किया है।</p>
+        <p class="hindi">उनका विजन है — एक डिजिटल, सशक्त और आत्मनिर्भर उत्तर प्रदेश जो राष्ट्र निर्माण में अग्रणी भूमिका निभाए।</p>
+        <div class="info-grid">
+          <div class="ic"><i class="fas fa-map-marker-alt"></i><h4>क्षेत्र</h4><p>कौशलपुरी मंडल, कानपुर, उत्तर प्रदेश</p></div>
+          <div class="ic"><i class="fas fa-graduation-cap"></i><h4>शिक्षा</h4><p>BCA — Allenhouse Business School</p></div>
+          <div class="ic"><i class="fas fa-laptop-code"></i><h4>पद</h4><p>आईटी संयोजक, कौशलपुरी मंडल, कानपुर</p></div>
+          <div class="ic"><i class="fas fa-calendar"></i><h4>राजनीति में</h4><p>2018 से — भाजपा युवा मोर्चा</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SANKALP -->
+<section id="sankalp">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-flag"></i> हमारा संकल्प</span>
+      <h2 class="sec-h hindi">विकास का <span>संकल्प</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">डिजिटल भारत और विकसित उत्तर प्रदेश के निर्माण के लिए हमारी प्रतिबद्धता।</p>
+    </div>
+    <div class="sk-grid">
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-laptop-code"></i></div><h3>डिजिटल भारत</h3><p>हर गांव, हर बूथ को डिजिटल बनाना। आईटी के माध्यम से संगठन को मजबूत करना और जनता से जोड़ना।</p></div>
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-users"></i></div><h3>युवा सशक्तिकरण</h3><p>युवाओं को राजनीतिक प्रक्रिया में शामिल करना, उन्हें प्रशिक्षित करना और नेतृत्व के अवसर देना।</p></div>
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-industry"></i></div><h3>आत्मनिर्भर भारत</h3><p>स्थानीय उद्योगों को बढ़ावा देना, रोजगार सृजन और स्वदेशी उत्पादों को प्रोत्साहन।</p></div>
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-graduation-cap"></i></div><h3>शिक्षा और तकनीक</h3><p>डिजिटल साक्षरता, कौशल विकास और तकनीकी शिक्षा को जन-जन तक पहुंचाना।</p></div>
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-sitemap"></i></div><h3>संगठन विस्तार</h3><p>भाजपा के संगठन को जमीनी स्तर पर मजबूत करना और हर बूथ पर सक्रिय कार्यकर्ता तैयार करना।</p></div>
+      <div class="sk-card reveal"><div class="sk-icon"><i class="fas fa-om"></i></div><h3>राष्ट्रवाद और विकास</h3><p>भारतीय संस्कृति और मूल्यों की रक्षा करते हुए आधुनिक विकास की राह पर आगे बढ़ना।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- UPLABDHIYAN -->
+<section id="uplabdhiyan">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-trophy"></i> उपलब्धियां</span>
+      <h2 class="sec-h hindi">संख्याओं में <span>सफलता</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="ach-grid">
+      <div class="ach-card reveal"><div class="ach-n" data-target="25000">0</div><div class="ach-l">डिजिटल कार्यकर्ता प्रशिक्षित</div></div>
+      <div class="ach-card reveal"><div class="ach-n" data-target="500">0</div><div class="ach-l">बूथ डिजिटल प्रबंधन</div></div>
+      <div class="ach-card reveal"><div class="ach-n" data-target="100000">0</div><div class="ach-l">सोशल मीडिया फॉलोअर्स</div></div>
+      <div class="ach-card reveal"><div class="ach-n" data-target="50">0</div><div class="ach-l">युवा कार्यक्रम</div></div>
+      <div class="ach-card reveal"><div class="ach-n" data-target="200">0</div><div class="ach-l">आईटी प्रशिक्षण शिविर</div></div>
+      <div class="ach-card reveal"><div class="ach-n" data-target="8">0</div><div class="ach-l">वर्षों की सेवा</div></div>
+    </div>
+    <div class="reveal center" style="margin-top:3rem">
+      <span class="sec-tag"><i class="fas fa-route"></i> राजनीतिक यात्रा</span>
+      <h2 class="sec-h hindi" style="margin-bottom:2rem">मेरी <span>यात्रा</span></h2>
+    </div>
+    <div class="tl">
+      <div class="tl-item reveal"><div class="tl-yr">2018</div><div class="tl-card"><h4>भाजपा युवा मोर्चा में शामिल</h4><p>छात्र जीवन में राजनीतिक यात्रा की शुरुआत, युवा अभियानों का नेतृत्व।</p></div></div>
+      <div class="tl-item reveal"><div class="tl-yr">2020</div><div class="tl-card"><h4>आईटी सेल सदस्य — कानपुर</h4><p>भाजपा के डिजिटल अभियान में सक्रिय भागीदारी, सोशल मीडिया प्रबंधन।</p></div></div>
+      <div class="tl-item reveal"><div class="tl-yr">2025</div><div class="tl-card"><h4>आईटी संयोजक — कौशलपुरी मंडल, कानपुर</h4><p>कौशलपुरी मंडल स्तर पर आईटी संयोजक नियुक्त। डिजिटल बूथ प्रबंधन और सोशल मीडिया अभियान का नेतृत्व।</p></div></div>
+      <div class="tl-item reveal"><div class="tl-yr">2026</div><div class="tl-card"><h4>BCA — Allenhouse Business School</h4><p>तकनीकी शिक्षा जारी, डिजिटल इंडिया के सपने को साकार करने की दिशा में अग्रसर।</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BJP CALENDAR SECTION -->
+<section id="bjp-calendar" style="background:linear-gradient(135deg,var(--navy2) 0%,var(--navy3) 100%)">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-calendar-check"></i> संगठन कैलेंडर</span>
+      <h2 class="sec-h hindi">भाजपा के प्रमुख <span>कार्यक्रम</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">भारतीय जनता पार्टी के वार्षिक संगठनात्मक कार्यक्रम एवं महत्वपूर्ण तिथियाँ।</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem">
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF6B00" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,107,0,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🪷</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">6 अप्रैल</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">भाजपा स्थापना दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">भाजपा का स्थापना दिवस — पूरे देश में संगठनात्मक कार्यक्रम, सदस्यता अभियान और जनसभाएं आयोजित होती हैं।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #D4AF37" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(212,175,55,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🙏</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">25 सितंबर</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">पं. दीनदयाल उपाध्याय जयंती</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">अंत्योदय और एकात्म मानववाद पर आधारित कार्यक्रम। गरीब कल्याण और सेवा अभियान।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF6B00" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,107,0,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🕯️</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">11 फरवरी</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">समर्पण दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">पं. दीनदयाल उपाध्याय पुण्यतिथि पर सेवा कार्यक्रम, रक्तदान और जन कल्याण अभियान।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #D4AF37" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(212,175,55,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🏛️</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">25 दिसंबर</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">सुशासन दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">अटल बिहारी वाजपेयी जयंती पर सुशासन कार्यक्रम। प्रशासनिक सुधार और जन जागरूकता।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF6B00" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,107,0,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">⚡</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">12 जनवरी</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">राष्ट्रीय युवा दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">स्वामी विवेकानंद जयंती — युवा अभियान, सम्मेलन और डिजिटल जागरूकता कार्यक्रम।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #D4AF37" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(212,175,55,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">⚔️</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">23 जनवरी</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">पराक्रम दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">नेताजी सुभाष चंद्र बोस जयंती — राष्ट्रभक्ति कार्यक्रम और युवा प्रेरणा सम्मेलन।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #138808" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(19,136,8,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🇮🇳</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">26 जनवरी</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">गणतंत्र दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">राष्ट्रभक्ति एवं संविधान आधारित कार्यक्रम। ध्वजारोहण और सांस्कृतिक आयोजन।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF9933" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,153,51,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🏳️</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">15 अगस्त</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">स्वतंत्रता दिवस</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">तिरंगा यात्रा, हर घर तिरंगा अभियान और राष्ट्र निर्माण कार्यक्रम।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF6B00" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,107,0,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🤝</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">सितंबर–अक्टूबर</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">सेवा पखवाड़ा</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">सेवा कार्य, रक्तदान, स्वच्छता अभियान और जन कल्याण कार्यक्रम।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #D4AF37" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(212,175,55,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">💻</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">निरंतर</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">डिजिटल भारत अभियान</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">सोशल मीडिया एवं डिजिटल जागरूकता अभियान — कौशलपुरी मंडल में निरंतर जारी।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF6B00" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,107,0,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🗳️</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">निरंतर</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">बूथ सशक्तिकरण अभियान</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">बूथ स्तर संगठन मजबूती — कौशलपुरी मंडल के सभी बूथों पर सक्रिय कार्यकर्ता तैयार करना।</p>
+      </div>
+
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.4rem;transition:all .3s;border-left:4px solid #FF9933" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,.4)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem">
+          <div style="background:rgba(255,153,51,.15);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">🚩</div>
+          <div><div style="font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.08em;font-family:Inter,sans-serif">अगस्त</div><h4 style="font-size:.92rem;font-weight:800;font-family:'Tiro Devanagari Hindi',serif">तिरंगा यात्रा</h4></div>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);line-height:1.7;font-family:'Tiro Devanagari Hindi',serif">हर घर तिरंगा अभियान और बाइक रैली — राष्ट्रभक्ति का महाउत्सव।</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-images"></i> मीडिया गैलरी</span>
+      <h2 class="sec-h hindi">सेवा के <span>पल</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">रैलियों, कार्यक्रमों और सामाजिक सेवा की झलकियां।</p>
+    </div>
+    <div class="gal-grid reveal">
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.16.jpeg" alt="बैठक"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.18.jpeg" alt="मंडल प्रशिक्षण"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.19 (1).jpeg" alt="कार्यक्रम"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.19 (2).jpeg" alt="युवा सम्मेलन"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.20.jpeg" alt="सामाजिक कार्य"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.20 (1).jpeg" alt="डिजिटल अभियान"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.21.jpeg" alt="रैली"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.21 (1).jpeg" alt="भाजपा कार्यक्रम"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.21 (2).jpeg" alt="संगठन बैठक"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.22.jpeg" alt="जनसभा"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.22 (1).jpeg" alt="युवा अभियान"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.23.jpeg" alt="सेवा कार्य"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.23 (1).jpeg" alt="प्रशिक्षण"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.23 (2).jpeg" alt="कार्यशाला"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.24.jpeg" alt="सम्मेलन"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.24 (1).jpeg" alt="डिजिटल मिशन"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.25.jpeg" alt="भाजपा बैठक"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.25 (1).jpeg" alt="युवा शक्ति"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.25 (2).jpeg" alt="संगठन कार्य"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+      <div class="gal-item"><img src="WhatsApp Image 2026-05-21 at 15.55.26.jpeg" alt="राष्ट्र सेवा"/><div class="gal-ov"><i class="fas fa-expand"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal">
+      <span class="sec-tag"><i class="fas fa-newspaper"></i> नवीनतम अपडेट</span>
+      <h2 class="sec-h hindi">ताज़ा <span>समाचार</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">संगठन समाचार, कार्यक्रम अपडेट और सरकारी योजनाओं की जानकारी।</p>
+    </div>
+    <div class="news-grid">
+      <div class="news-card reveal"><div class="news-thumb"><img src="WhatsApp Image 2026-05-21 at 15.55.22.jpeg" alt="डिजिटल अभियान"/></div><div class="news-body"><div class="news-cat">डिजिटल अभियान</div><h3 class="news-title">500 बूथों पर डिजिटल प्रबंधन प्रणाली लागू</h3><p class="news-desc">आर्यन शुक्ला के नेतृत्व में कौशलपुरी मंडल के 500 बूथों पर आधुनिक डिजिटल प्रबंधन प्रणाली सफलतापूर्वक लागू की गई।</p><div class="news-date"><i class="fas fa-calendar"></i> 15 मई 2026</div></div></div>
+      <div class="news-card reveal"><div class="news-thumb"><img src="WhatsApp Image 2026-05-21 at 15.55.23.jpeg" alt="युवा अभियान"/></div><div class="news-body"><div class="news-cat">युवा अभियान</div><h3 class="news-title">युवा आईटी प्रशिक्षण शिविर में 1000+ कार्यकर्ता</h3><p class="news-desc">तीन दिवसीय युवा आईटी प्रशिक्षण शिविर में कौशलपुरी मंडल से 1000 से अधिक कार्यकर्ताओं ने भाग लिया।</p><div class="news-date"><i class="fas fa-calendar"></i> 10 मई 2026</div></div></div>
+      <div class="news-card reveal"><div class="news-thumb"><img src="WhatsApp Image 2026-05-21 at 15.55.24.jpeg" alt="सरकारी योजना"/></div><div class="news-body"><div class="news-cat">सरकारी योजना</div><h3 class="news-title">डिजिटल इंडिया मिशन — कानपुर में नई पहल</h3><p class="news-desc">कानपुर में डिजिटल इंडिया मिशन के तहत ग्रामीण क्षेत्रों में इंटरनेट कनेक्टिविटी का विस्तार।</p><div class="news-date"><i class="fas fa-calendar"></i> 5 मई 2026</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-video"></i> वीडियो</span>
+      <h2 class="sec-h hindi">भाषण और <span>कार्यक्रम</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="vid-grid">
+      <div class="vid-card reveal" data-video="bhasan.mp4">
+        <div class="vid-thumb">
+          <video src="bhasan.mp4" style="width:100%;height:100%;object-fit:cover" preload="metadata"></video>
+          <div class="vid-play"><div class="vid-play-btn"><i class="fas fa-play"></i></div></div>
+        </div>
+        <div class="vid-body"><div class="vid-title">भाषण — आर्यन शुक्ला</div><div class="vid-date"><i class="fas fa-video"></i> कौशलपुरी मंडल, कानपुर</div></div>
+      </div>
+      <div class="vid-card reveal" data-video="jangan man.mp4">
+        <div class="vid-thumb">
+          <video src="jangan man.mp4" style="width:100%;height:100%;object-fit:cover" preload="metadata"></video>
+          <div class="vid-play"><div class="vid-play-btn"><i class="fas fa-play"></i></div></div>
+        </div>
+        <div class="vid-body"><div class="vid-title">जन गण मन — राष्ट्रगान</div><div class="vid-date"><i class="fas fa-flag"></i> राष्ट्रीय गान</div></div>
+      </div>
+      <div class="vid-card reveal" data-video="full vande matram.mp4">
+        <div class="vid-thumb">
+          <video src="full vande matram.mp4" style="width:100%;height:100%;object-fit:cover" preload="metadata"></video>
+          <div class="vid-play"><div class="vid-play-btn"><i class="fas fa-play"></i></div></div>
+        </div>
+        <div class="vid-body"><div class="vid-title">वंदे मातरम् — पूर्ण</div><div class="vid-date"><i class="fas fa-om"></i> राष्ट्रीय गीत</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEER -->
+<section id="volunteer">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="vol-wrap">
+      <div class="reveal">
+        <span class="sec-tag"><i class="fas fa-user-plus"></i> स्वयंसेवक</span>
+        <h2 class="sec-h hindi">अभियान से <span>जुड़ें</span></h2>
+        <div class="divider"></div>
+        <p class="hindi" style="color:var(--muted);font-size:.9rem;margin-bottom:1.5rem">राष्ट्र निर्माण के इस महायज्ञ में अपना योगदान दें। आज ही स्वयंसेवक के रूप में पंजीकरण करें।</p>
+        <div class="vol-point"><i class="fas fa-check-circle"></i><span>डिजिटल अभियान में भागीदारी</span></div>
+        <div class="vol-point"><i class="fas fa-check-circle"></i><span>आईटी प्रशिक्षण का अवसर</span></div>
+        <div class="vol-point"><i class="fas fa-check-circle"></i><span>युवा नेतृत्व विकास</span></div>
+        <div class="vol-point"><i class="fas fa-check-circle"></i><span>संगठन में सक्रिय भूमिका</span></div>
+        <div class="vol-point"><i class="fas fa-check-circle"></i><span>राष्ट्र सेवा का अवसर</span></div>
+      </div>
+      <div class="reveal">
+        <form class="v-form" id="vol-form">
+          <div class="fr">
+            <div class="fg"><label>पूरा नाम</label><input type="text" placeholder="आपका नाम" required/></div>
+            <div class="fg"><label>मोबाइल नंबर</label><input type="tel" placeholder="+91 XXXXX XXXXX" required/></div>
+          </div>
+          <div class="fr">
+            <div class="fg"><label>ईमेल</label><input type="email" placeholder="email@example.com"/></div>
+            <div class="fg"><label>जिला</label>
+              <select><option value="">जिला चुनें</option><option>कानपुर नगर</option><option>कानपुर देहात</option><option>उन्नाव</option><option>लखनऊ</option><option>अन्य</option></select>
+            </div>
+          </div>
+          <div class="fg"><label>रुचि क्षेत्र</label>
+            <select><option value="">क्षेत्र चुनें</option><option>आईटी और डिजिटल</option><option>सोशल मीडिया</option><option>बूथ प्रबंधन</option><option>युवा अभियान</option><option>सामाजिक कार्य</option></select>
+          </div>
+          <div class="fg"><label>संदेश</label><textarea placeholder="अपना संदेश लिखें..."></textarea></div>
+          <button type="submit" class="btn-sub"><i class="fas fa-paper-plane"></i> &nbsp;पंजीकरण करें</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JANTA KI AWAZ -->
+<section id="awaz">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-quote-left"></i> जनता की आवाज़</span>
+      <h2 class="sec-h hindi">लोगों के <span>विचार</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="awaz-grid">
+      <div class="awaz-card reveal"><div class="awaz-stars">★★★★★</div><p class="awaz-text">"आर्यन शुक्ला जी ने हमारे बूथ को डिजिटल बनाया। अब हम सभी कार्यकर्ता ऑनलाइन जुड़े हैं। बहुत अच्छा काम है।"</p><div class="awaz-author"><img class="awaz-av" src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ram" alt=""/><div><div class="awaz-name">रामप्रसाद यादव</div><div class="awaz-loc">कानपुर देहात, UP</div></div></div></div>
+      <div class="awaz-card reveal"><div class="awaz-stars">★★★★★</div><p class="awaz-text">"युवाओं को राजनीति में लाने का जो काम आर्यन जी कर रहे हैं वो सराहनीय है। डिजिटल इंडिया का सपना साकार हो रहा है।"</p><div class="awaz-author"><img class="awaz-av" src="https://api.dicebear.com/7.x/avataaars/svg?seed=Priya" alt=""/><div><div class="awaz-name">प्रिया शर्मा</div><div class="awaz-loc">उन्नाव, UP</div></div></div></div>
+      <div class="awaz-card reveal"><div class="awaz-stars">★★★★★</div><p class="awaz-text">"आईटी प्रशिक्षण शिविर में भाग लेकर मुझे बहुत कुछ सीखने को मिला। आर्यन जी का मार्गदर्शन अतुलनीय है।"</p><div class="awaz-author"><img class="awaz-av" src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rahul" alt=""/><div><div class="awaz-name">राहुल गुप्ता</div><div class="awaz-loc">कानपुर, UP</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal">
+      <span class="sec-tag"><i class="fas fa-calendar-alt"></i> कार्यक्रम</span>
+      <h2 class="sec-h hindi">आगामी <span>कार्यक्रम</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="cd-wrap reveal">
+      <div class="cd-title">⏳ अगला कार्यक्रम — स्वतंत्रता दिवस तिरंगा यात्रा • 15 अगस्त 2026</div>
+      <div class="cd-boxes">
+        <div class="cd-box"><div class="cd-n" id="cd-d">00</div><div class="cd-l">दिन</div></div>
+        <div class="cd-box"><div class="cd-n" id="cd-h">00</div><div class="cd-l">घंटे</div></div>
+        <div class="cd-box"><div class="cd-n" id="cd-m">00</div><div class="cd-l">मिनट</div></div>
+        <div class="cd-box"><div class="cd-n" id="cd-s">00</div><div class="cd-l">सेकंड</div></div>
+      </div>
+    </div>
+    <div class="ev-grid">
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">15</div><div class="ev-mon">Aug</div></div>
+        <div class="ev-info">
+          <h4>स्वतंत्रता दिवस — तिरंगा यात्रा</h4>
+          <p>हर घर तिरंगा अभियान, बाइक रैली और राष्ट्र निर्माण कार्यक्रम</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> कौशलपुरी मंडल, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">25</div><div class="ev-mon">Sep</div></div>
+        <div class="ev-info">
+          <h4>पं. दीनदयाल उपाध्याय जयंती</h4>
+          <p>अंत्योदय और एकात्म मानववाद पर आधारित सेवा कार्यक्रम</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> भाजपा कार्यालय, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">01</div><div class="ev-mon">Oct</div></div>
+        <div class="ev-info">
+          <h4>सेवा पखवाड़ा — रक्तदान शिविर</h4>
+          <p>रक्तदान, स्वच्छता अभियान और जन कल्याण कार्यक्रम</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> कौशलपुरी मंडल, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">25</div><div class="ev-mon">Dec</div></div>
+        <div class="ev-info">
+          <h4>सुशासन दिवस</h4>
+          <p>अटल बिहारी वाजपेयी जयंती — सुशासन और जन जागरूकता कार्यक्रम</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> भाजपा कार्यालय, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">12</div><div class="ev-mon">Jan</div></div>
+        <div class="ev-info">
+          <h4>राष्ट्रीय युवा दिवस</h4>
+          <p>स्वामी विवेकानंद जयंती — युवा सम्मेलन और डिजिटल जागरूकता अभियान</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> कौशलपुरी मंडल, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">26</div><div class="ev-mon">Jan</div></div>
+        <div class="ev-info">
+          <h4>गणतंत्र दिवस समारोह</h4>
+          <p>ध्वजारोहण, संविधान आधारित कार्यक्रम और सांस्कृतिक आयोजन</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> जिला मुख्यालय, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">11</div><div class="ev-mon">Feb</div></div>
+        <div class="ev-info">
+          <h4>समर्पण दिवस</h4>
+          <p>पं. दीनदयाल उपाध्याय पुण्यतिथि — सेवा कार्यक्रम और रक्तदान</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> कौशलपुरी मंडल, कानपुर</div>
+        </div>
+      </div>
+      <div class="ev-card reveal">
+        <div class="ev-date"><div class="ev-day">06</div><div class="ev-mon">Apr</div></div>
+        <div class="ev-info">
+          <h4>भाजपा स्थापना दिवस</h4>
+          <p>संगठनात्मक कार्यक्रम, सदस्यता अभियान और जनसभा</p>
+          <div class="ev-loc"><i class="fas fa-map-marker-alt"></i> कौशलपुरी मंडल, कानपुर</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-share-alt"></i> सोशल मीडिया</span>
+      <h2 class="sec-h hindi">जुड़ें <span>सोशल मीडिया पर</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">हमारे सोशल मीडिया पेज को फॉलो करें और डिजिटल अभियान का हिस्सा बनें।</p>
+    </div>
+    <div class="soc-grid">
+      <a href="https://www.facebook.com/profile.php?id=61559695644586" target="_blank" class="soc-card soc-fb reveal"><i class="fab fa-facebook-f"></i><h4>फेसबुक</h4><p>1.2K फॉलोअर्स</p></a>
+      <a href="https://www.instagram.com/aryanshukla_2312" target="_blank" class="soc-card soc-ig reveal"><i class="fab fa-instagram"></i><h4>इंस्टाग्राम</h4><p>@aryanshukla_2312</p></a>
+      <a href="https://twitter.com/bjp_4_aryan" target="_blank" class="soc-card soc-tw reveal"><i class="fab fa-twitter"></i><h4>एक्स (ट्विटर)</h4><p>@bjp_4_aryan</p></a>
+      <a href="#" class="soc-card soc-yt reveal"><i class="fab fa-youtube"></i><h4>यूट्यूब</h4><p>Aryan Shukla BJP</p></a>
+      <a href="https://wa.me/919236175474" target="_blank" class="soc-card soc-wa reveal"><i class="fab fa-whatsapp"></i><h4>व्हाट्सऐप</h4><p>+91 9236175474</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal">
+      <span class="sec-tag"><i class="fas fa-envelope"></i> संपर्क</span>
+      <h2 class="sec-h hindi">संपर्क <span>करें</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">किसी भी जानकारी, सुझाव या शिकायत के लिए हमसे संपर्क करें।</p>
+    </div>
+    <div class="con-grid">
+      <div class="reveal">
+        <div class="con-info">
+          <h3>कार्यालय और संपर्क</h3>
+          <p>हमारी टीम आपकी सेवा के लिए सदैव तत्पर है।</p>
+          <div class="ci"><div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div><div><h5>कार्यालय पता</h5><p>119/499, दर्शन पुरवा, कल्पी रोड,<br/>कानपुर — 208012</p></div></div>
+          <div class="ci"><div class="ci-icon"><i class="fas fa-phone"></i></div><div><h5>मोबाइल / व्हाट्सऐप</h5><p><a href="https://wa.me/919236175474" style="color:#fff">+91 9236175474</a></p></div></div>
+          <div class="ci"><div class="ci-icon"><i class="fas fa-envelope"></i></div><div><h5>ईमेल</h5><p>aryanshukla8429@gmail.com</p></div></div>
+          <div class="ci"><div class="ci-icon"><i class="fas fa-clock"></i></div><div><h5>कार्यालय समय</h5><p>सोम–शनि: सुबह 10 बजे – शाम 6 बजे</p></div></div>
+          <div class="con-soc">
+            <a href="https://www.facebook.com/profile.php?id=61559695644586" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/aryanshukla_2312" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/bjp_4_aryan" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://wa.me/919236175474" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form class="v-form" id="con-form" action="https://formspree.io/f/maqkoyzo" method="POST">
+          <input type="hidden" name="_replyto" value="aryanshukla8429@gmail.com"/>
+          <input type="hidden" name="_subject" value="🪷 नया संदेश — आर्यन शुक्ला वेबसाइट"/>
+          <input type="text" name="_gotcha" style="display:none"/>
+          <div class="fr">
+            <div class="fg"><label>पूरा नाम</label><input type="text" placeholder="आपका नाम" required/></div>
+            <div class="fg"><label>मोबाइल</label><input type="tel" placeholder="+91 XXXXX XXXXX" required/></div>
+          </div>
+          <div class="fg"><label>ईमेल</label><input type="email" placeholder="email@example.com"/></div>
+          <div class="fg"><label>विषय</label><input type="text" placeholder="संदेश का विषय" required/></div>
+          <div class="fg"><label>संदेश</label><textarea placeholder="अपना संदेश लिखें..."></textarea></div>
+          <button type="submit" class="btn-sub"><i class="fas fa-paper-plane"></i> &nbsp;संदेश भेजें</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="fb">
+      <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem">
+        <div class="lotus-icon" style="width:38px;height:38px;font-size:1.1rem"><img src="bjpimage.png" alt="BJP" style="width:100%;height:100%;border-radius:50%;object-fit:cover"/></div>
+        <div><div style="font-size:1.1rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-family:'Tiro Devanagari Hindi',serif">आर्यन शुक्ला</div><div style="font-size:.6rem;color:rgba(255,255,255,.4)">आईटी संयोजक • कौशलपुरी मंडल • भाजपा</div></div>
+      </div>
+      <p>डिजिटल भारत और विकसित उत्तर प्रदेश के निर्माण हेतु समर्पित। जय हिंद 🇮🇳</p>
+      <div style="display:flex;gap:.6rem;margin-top:1rem">
+        <a href="https://www.facebook.com/profile.php?id=61559695644586" target="_blank" style="width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;transition:all .2s" onmouseover="this.style.background='#1877f2';this.style.color='#fff'" onmouseout="this.style.background='var(--glass)';this.style.color='var(--muted)'"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/aryanshukla_2312" target="_blank" style="width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;transition:all .2s" onmouseover="this.style.background='#e1306c';this.style.color='#fff'" onmouseout="this.style.background='var(--glass)';this.style.color='var(--muted)'"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com/bjp_4_aryan" target="_blank" style="width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;transition:all .2s" onmouseover="this.style.background='#1da1f2';this.style.color='#fff'" onmouseout="this.style.background='var(--glass)';this.style.color='var(--muted)'"><i class="fab fa-twitter"></i></a>
+        <a href="https://wa.me/919236175474" target="_blank" style="width:36px;height:36px;border-radius:50%;background:var(--glass);border:1px solid var(--gb);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;transition:all .2s" onmouseover="this.style.background='#25d366';this.style.color='#fff'" onmouseout="this.style.background='var(--glass)';this.style.color='var(--muted)'"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="fc"><h4>त्वरित लिंक</h4><ul><li><a href="#hero">होम</a></li><li><a href="#about">परिचय</a></li><li><a href="#sankalp">संकल्प</a></li><li><a href="#uplabdhiyan">उपलब्धियां</a></li><li><a href="#gallery">गैलरी</a></li></ul></div>
+    <div class="fc"><h4>जुड़ें</h4><ul><li><a href="#volunteer">स्वयंसेवक बनें</a></li><li><a href="#contact">संपर्क करें</a></li><li><a href="#events">कार्यक्रम</a></li><li><a href="#social">सोशल मीडिया</a></li><li><a href="#awaz">जनता की आवाज़</a></li></ul></div>
+    <div class="fc"><h4>संपर्क</h4><ul><li><a href="#">भाजपा कार्यालय, कानपुर</a></li><li><a href="tel:+919236175474">+91 9236175474</a></li><li><a href="mailto:aryanshukla8429@gmail.com">aryanshukla8429@gmail.com</a></li><li><a href="https://www.instagram.com/aryanshukla_2312" target="_blank">Instagram</a></li><li><a href="https://www.linkedin.com/in/aryan-shukla-02017b328" target="_blank">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="fb-bot">
+    <p>© 2026 आर्यन शुक्ला | भाजपा | उत्तर प्रदेश। सर्वाधिकार सुरक्षित।</p>
+    <div style="display:flex;align-items:center;gap:.7rem"><div class="flag-strip"><div class="fs fs1"></div><div class="fs fs2"></div><div class="fs fs3"></div></div><span style="font-size:.72rem;color:rgba(255,255,255,.3)">जय हिंद 🇮🇳</span></div>
+  </div>
+</footer>
+<button id="top-btn"><i class="fas fa-arrow-up"></i></button>
+<a href="https://wa.me/919236175474" class="wa-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+/* PARTICLES */
+const pc=document.getElementById("pts");
+for(let i=0;i<18;i++){
+  const p=document.createElement("div");p.className="pt";
+  const s=Math.random()*5+2;
+  p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;background:${Math.random()>.5?'rgba(255,107,0,.6)':'rgba(212,175,55,.6)'};animation-duration:${Math.random()*14+7}s;animation-delay:${Math.random()*8}s`;
+  pc.appendChild(p);
+}
+/* SCROLL */
+const nav=document.getElementById("nav"),topBtn=document.getElementById("top-btn"),prog=document.getElementById("prog");
+const secs=document.querySelectorAll("section[id]");
+window.addEventListener("scroll",()=>{
+  const sy=window.scrollY,sh=document.documentElement;
+  prog.style.width=(sy/(sh.scrollHeight-sh.clientHeight)*100)+"%";
+  nav.classList.toggle("scrolled",sy>60);
+  topBtn.classList.toggle("show",sy>400);
+  let cur="";secs.forEach(s=>{if(sy>=s.offsetTop-140)cur=s.id;});
+  document.querySelectorAll(".nav-links a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+cur));
+});
+/* REVEAL + COUNTER */
+function animCount(el){
+  const t=parseInt(el.dataset.target),dur=2000,step=t/dur*16;
+  let c=0;
+  const tm=setInterval(()=>{
+    c+=step;if(c>=t){c=t;clearInterval(tm);}
+    el.textContent=t>=10000?Math.floor(c).toLocaleString('en-IN'):Math.floor(c);
+  },16);
+}
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add("visible");
+      e.target.querySelectorAll("[data-target]").forEach(el=>animCount(el));
+    }
+  });
+},{threshold:0.12});
+document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+/* COUNTDOWN */
+function cd(){
+  const t=new Date("2026-08-15T08:00:00"),n=new Date(),d=t-n;
+  if(d<=0)return;
+  document.getElementById("cd-d").textContent=String(Math.floor(d/86400000)).padStart(2,"0");
+  document.getElementById("cd-h").textContent=String(Math.floor((d%86400000)/3600000)).padStart(2,"0");
+  document.getElementById("cd-m").textContent=String(Math.floor((d%3600000)/60000)).padStart(2,"0");
+  document.getElementById("cd-s").textContent=String(Math.floor((d%60000)/1000)).padStart(2,"0");
+}
+setInterval(cd,1000);cd();
+/* MOBILE MENU */
+document.getElementById("ham").addEventListener("click",()=>document.getElementById("mob-nav").classList.toggle("open"));
+function cm(){document.getElementById("mob-nav").classList.remove("open");}
+/* BACK TOP */
+topBtn.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+/* DARK MODE */
+document.getElementById("dark-btn").addEventListener("click",()=>{
+  document.body.style.background=document.body.style.background==="#f0f4ff"?"":"#f0f4ff";
+});
+/* FORMS */
+/* Contact form — real Formspree email */
+document.getElementById("con-form").addEventListener("submit",e=>{
+  const btn=e.target.querySelector("button[type=submit]");
+  btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> &nbsp;भेजा जा रहा है...';
+  btn.style.opacity="0.8";
+});
+/* Volunteer form — local confirmation */
+document.getElementById("vol-form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const btn=e.target.querySelector("button[type=submit]");
+  btn.innerHTML='<i class="fas fa-check"></i> &nbsp;पंजीकरण सफल!';
+  btn.style.background="linear-gradient(135deg,#10b981,#059669)";
+  setTimeout(()=>{btn.innerHTML='<i class="fas fa-paper-plane"></i> &nbsp;पंजीकरण करें';btn.style.background="";btn.style.opacity="1";e.target.reset();},3000);
+});
+</script>
+
+<!-- ═══════════════════════════════════════════
+     PREMIUM UPGRADE CSS
+═══════════════════════════════════════════ -->
+<style>
+/* SCROLL INDICATOR */
+.scroll-ind{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;z-index:3;animation:bounce 2s infinite}
+.scroll-ind span{font-size:.68rem;color:rgba(255,255,255,.5);letter-spacing:.1em;font-family:'Tiro Devanagari Hindi',serif}
+.scroll-ind i{color:var(--s1);font-size:1.2rem}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+/* VISITOR COUNTER BADGE */
+.visitor-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,107,0,.12);border:1px solid rgba(255,107,0,.25);padding:.35rem .9rem;border-radius:999px;font-size:.75rem;color:rgba(255,255,255,.7);margin-bottom:1rem;font-family:'Tiro Devanagari Hindi',serif}
+.visitor-dot{width:7px;height:7px;border-radius:50%;background:#22c55e;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+
+/* SLOGAN ROTATOR */
+.slogan-wrap{min-height:2.2rem;margin-bottom:1rem;overflow:hidden}
+.slogan-text{font-size:1rem;color:var(--gold);font-weight:600;font-family:'Tiro Devanagari Hindi',serif;animation:sloganIn .5s ease}
+@keyframes sloganIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+/* NOTIFICATION BELL */
+.notif-wrap{position:relative}
+.notif-bell{background:var(--glass);border:1px solid var(--gb);color:var(--text);width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.95rem;transition:all .2s;position:relative}
+.notif-bell:hover{background:var(--s1);color:#fff}
+.notif-dot{position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:#ef4444;border:2px solid var(--navy2)}
+.notif-dropdown{position:absolute;top:calc(100% + .6rem);right:0;width:280px;background:var(--navy2);border:1px solid var(--gb);border-radius:var(--r);padding:.8rem;z-index:999;display:none;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.notif-dropdown.open{display:block}
+.notif-item{padding:.6rem .5rem;border-bottom:1px solid rgba(255,255,255,.06);font-size:.78rem;color:var(--muted);font-family:'Tiro Devanagari Hindi',serif}
+.notif-item:last-child{border-bottom:none}
+.notif-item i{color:var(--s1);margin-right:.4rem}
+
+/* 3D TILT CARDS */
+.sk-card{transform-style:preserve-3d;will-change:transform}
+
+/* LIGHTBOX */
+.lb-overlay{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(8px)}
+.lb-overlay.open{opacity:1;pointer-events:all}
+.lb-img-wrap{position:relative;max-width:90vw;max-height:85vh}
+.lb-img-wrap img{max-width:88vw;max-height:80vh;border-radius:var(--r);object-fit:contain;box-shadow:0 24px 80px rgba(0,0,0,.7)}
+.lb-close{position:absolute;top:-2.5rem;right:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;cursor:pointer;transition:all .2s}
+.lb-close:hover{background:#ef4444;transform:rotate(90deg)}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;cursor:pointer;transition:all .2s}
+.lb-prev{left:-3.5rem}.lb-next{right:-3.5rem}
+.lb-prev:hover,.lb-next:hover{background:var(--s1)}
+
+/* VIDEO MODAL */
+.vid-modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(8px)}
+.vid-modal.open{opacity:1;pointer-events:all}
+.vid-modal-inner{position:relative;width:min(800px,90vw)}
+.vid-modal-inner iframe{width:100%;aspect-ratio:16/9;border-radius:var(--r);border:none}
+.vid-modal-close{position:absolute;top:-2.5rem;right:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;cursor:pointer;transition:all .2s}
+.vid-modal-close:hover{background:#ef4444;transform:rotate(90deg)}
+
+/* GOOGLE MAP SECTION */
+#map-section{background:var(--navy2)}
+.map-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;align-items:start}
+.map-info h3{font-size:1.1rem;font-weight:800;margin-bottom:.8rem;font-family:'Tiro Devanagari Hindi',serif}
+.map-info p{color:var(--muted);font-size:.87rem;margin-bottom:1.5rem;font-family:'Tiro Devanagari Hindi',serif}
+.map-detail{display:flex;align-items:flex-start;gap:.8rem;margin-bottom:1rem}
+.map-icon{width:40px;height:40px;border-radius:10px;background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.2);display:flex;align-items:center;justify-content:center;color:var(--s1);font-size:.9rem;flex-shrink:0;margin-top:.1rem}
+.map-detail h5{font-size:.75rem;color:var(--muted);margin-bottom:.15rem;font-family:'Tiro Devanagari Hindi',serif}
+.map-detail p{font-size:.85rem;font-weight:600;font-family:'Tiro Devanagari Hindi',serif}
+.map-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.map-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.1rem;border-radius:999px;font-size:.78rem;font-weight:700;transition:all .2s;font-family:'Tiro Devanagari Hindi',serif}
+.map-btn-nav{background:var(--grad);color:#fff;box-shadow:0 4px 14px rgba(255,107,0,.35)}
+.map-btn-nav:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(255,107,0,.5)}
+.map-btn-call{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);color:#22c55e}
+.map-btn-call:hover{background:#22c55e;color:#fff;transform:translateY(-2px)}
+.map-embed{border-radius:var(--r);overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.5);border:1px solid var(--gb)}
+.map-embed iframe{width:100%;height:380px;border:none;display:block}
+
+/* AI CHATBOT */
+.chat-bubble{position:fixed;bottom:6rem;right:1.5rem;z-index:996}
+.chat-toggle{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;font-size:1.3rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(99,102,241,.5);transition:all .3s;animation:chatPulse 3s infinite}
+@keyframes chatPulse{0%,100%{box-shadow:0 4px 20px rgba(99,102,241,.5)}50%{box-shadow:0 4px 36px rgba(99,102,241,.8)}}
+.chat-toggle:hover{transform:scale(1.1)}
+.chat-box{position:absolute;bottom:4rem;right:0;width:300px;background:var(--navy2);border:1px solid var(--gb);border-radius:var(--r);overflow:hidden;display:none;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.chat-box.open{display:flex;flex-direction:column}
+.chat-head{background:linear-gradient(135deg,#6366f1,#8b5cf6);padding:.9rem 1rem;display:flex;align-items:center;justify-content:space-between}
+.chat-head-info{display:flex;align-items:center;gap:.6rem}
+.chat-avatar{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:1rem}
+.chat-head h4{font-size:.85rem;font-weight:700;font-family:'Tiro Devanagari Hindi',serif}
+.chat-head p{font-size:.65rem;color:rgba(255,255,255,.7);font-family:'Tiro Devanagari Hindi',serif}
+.chat-close-btn{background:none;color:#fff;font-size:1rem;opacity:.7;transition:opacity .2s}
+.chat-close-btn:hover{opacity:1}
+.chat-msgs{height:220px;overflow-y:auto;padding:.8rem;display:flex;flex-direction:column;gap:.6rem}
+.chat-msgs::-webkit-scrollbar{width:3px}
+.chat-msgs::-webkit-scrollbar-thumb{background:var(--s1);border-radius:3px}
+.msg{max-width:85%;padding:.55rem .8rem;border-radius:12px;font-size:.78rem;line-height:1.5;font-family:'Tiro Devanagari Hindi',serif}
+.msg-bot{background:rgba(255,255,255,.08);color:var(--text);align-self:flex-start;border-bottom-left-radius:4px}
+.msg-user{background:linear-gradient(135deg,var(--s1),var(--s2));color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chat-quick{padding:.5rem .8rem;display:flex;gap:.4rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.06)}
+.qbtn{background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.2);color:var(--s2);padding:.3rem .6rem;border-radius:999px;font-size:.68rem;cursor:pointer;transition:all .2s;font-family:'Tiro Devanagari Hindi',serif}
+.qbtn:hover{background:var(--s1);color:#fff;border-color:var(--s1)}
+.chat-input-row{display:flex;gap:.4rem;padding:.6rem .8rem;border-top:1px solid rgba(255,255,255,.06)}
+.chat-input{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:.45rem .7rem;color:#fff;font-size:.78rem;font-family:'Tiro Devanagari Hindi',serif}
+.chat-input:focus{outline:none;border-color:var(--s1)}
+.chat-send{background:var(--grad);color:#fff;width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.8rem;flex-shrink:0;transition:all .2s}
+.chat-send:hover{transform:scale(1.1)}
+
+/* POLL SECTION */
+#poll-section{background:var(--navy)}
+.poll-card{background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:2rem;max-width:700px;margin:0 auto}
+.poll-q{font-size:1.05rem;font-weight:700;margin-bottom:1.5rem;font-family:'Tiro Devanagari Hindi',serif}
+.poll-opt{display:flex;align-items:center;gap:.8rem;margin-bottom:.9rem;cursor:pointer}
+.poll-opt input{display:none}
+.poll-opt-label{flex:1;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.1);border-radius:10px;padding:.7rem 1rem;font-size:.88rem;transition:all .2s;position:relative;overflow:hidden;font-family:'Tiro Devanagari Hindi',serif}
+.poll-opt:hover .poll-opt-label{border-color:var(--s1);background:rgba(255,107,0,.08)}
+.poll-opt input:checked + .poll-opt-label{border-color:var(--s1);background:rgba(255,107,0,.12);color:#fff}
+.poll-bar{position:absolute;left:0;top:0;bottom:0;background:rgba(255,107,0,.15);border-radius:10px;transition:width 1s ease;width:0}
+.poll-pct{font-size:.75rem;color:var(--gold);font-weight:700;min-width:35px;text-align:right;font-family:'Inter',sans-serif}
+.poll-submit{margin-top:1.2rem;background:var(--grad);color:#fff;padding:.75rem 2rem;border-radius:999px;font-weight:700;font-size:.88rem;box-shadow:0 4px 16px rgba(255,107,0,.35);transition:all .2s;font-family:'Tiro Devanagari Hindi',serif}
+.poll-submit:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,107,0,.5)}
+.poll-result{display:none;margin-top:1rem;padding:1rem;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2);border-radius:10px;font-size:.85rem;color:#22c55e;text-align:center;font-family:'Tiro Devanagari Hindi',serif}
+
+/* DARK MODE */
+body.light-mode{
+  --navy:#f0f4ff;--navy2:#e8eeff;--navy3:#dde5ff;
+  --text:#1a1a2e;--muted:rgba(0,0,0,0.55);
+  --glass:rgba(0,0,0,0.04);--gb:rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE ADDITIONS */
+@media(max-width:900px){.map-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.lb-prev{left:-1.5rem}.lb-next{right:-1.5rem}.chat-box{width:260px}}
+</style>
+
+<!-- LIGHTBOX -->
+<div class="lb-overlay" id="lb-overlay">
+  <div class="lb-img-wrap">
+    <button class="lb-close" id="lb-close"><i class="fas fa-times"></i></button>
+    <button class="lb-prev" id="lb-prev"><i class="fas fa-chevron-left"></i></button>
+    <img id="lb-img" src="" alt=""/>
+    <button class="lb-next" id="lb-next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</div>
+
+<!-- VIDEO MODAL -->
+<div class="vid-modal" id="vid-modal">
+  <div class="vid-modal-inner">
+    <button class="vid-modal-close" id="vid-modal-close"><i class="fas fa-times"></i></button>
+    <video id="vid-player" controls style="width:100%;border-radius:16px;background:#000" preload="none"></video>
+  </div>
+</div>
+
+<!-- AI CHATBOT -->
+<div class="chat-bubble">
+  <div class="chat-box" id="chat-box">
+    <div class="chat-head">
+      <div class="chat-head-info">
+        <div class="chat-avatar">🤖</div>
+        <div><h4>BJP सहायक</h4><p>ऑनलाइन • तुरंत जवाब</p></div>
+      </div>
+      <button class="chat-close-btn" id="chat-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chat-msgs" id="chat-msgs">
+      <div class="msg msg-bot">नमस्ते! 🙏 मैं आर्यन शुक्ला जी का डिजिटल सहायक हूं। आप क्या जानना चाहते हैं?</div>
+    </div>
+    <div class="chat-quick">
+      <button class="qbtn" onclick="askBot('कार्यक्रम कब है?')">📅 कार्यक्रम</button>
+      <button class="qbtn" onclick="askBot('सदस्य कैसे बनें?')">🪷 सदस्यता</button>
+      <button class="qbtn" onclick="askBot('संपर्क कैसे करें?')">📞 संपर्क</button>
+      <button class="qbtn" onclick="askBot('डिजिटल अभियान क्या है?')">💻 अभियान</button>
+    </div>
+    <div class="chat-input-row">
+      <input class="chat-input" id="chat-input" placeholder="संदेश लिखें..." onkeydown="if(event.key==='Enter')sendChat()"/>
+      <button class="chat-send" onclick="sendChat()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <button class="chat-toggle" id="chat-toggle" title="BJP सहायक"><i class="fas fa-robot"></i></button>
+</div>
+
+
+<!-- GOOGLE MAP SECTION -->
+<section id="map-section" style="background:var(--navy2)">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-map-marker-alt"></i> कार्यालय स्थान</span>
+      <h2 class="sec-h hindi">हमारा <span>कार्यालय</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">119/499, दर्शन पुरवा, कल्पी रोड, कानपुर — 208012</p>
+    </div>
+
+    <!-- INFO CARDS ROW -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;margin-bottom:2rem">
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.2rem;text-align:center">
+        <i class="fas fa-map-marker-alt" style="font-size:1.5rem;color:var(--s1);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:.72rem;color:var(--muted);margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif">पता</div>
+        <div style="font-size:.82rem;font-weight:700;font-family:'Tiro Devanagari Hindi',serif">119/499, दर्शन पुरवा<br/>कल्पी रोड, कानपुर — 208012</div>
+      </div>
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.2rem;text-align:center">
+        <i class="fas fa-phone" style="font-size:1.5rem;color:var(--s1);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:.72rem;color:var(--muted);margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif">मोबाइल / व्हाट्सऐप</div>
+        <div style="font-size:.82rem;font-weight:700"><a href="tel:+919236175474" style="color:#fff">+91 9236175474</a></div>
+      </div>
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.2rem;text-align:center">
+        <i class="fas fa-envelope" style="font-size:1.5rem;color:var(--s1);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:.72rem;color:var(--muted);margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif">ईमेल</div>
+        <div style="font-size:.78rem;font-weight:700">aryanshukla8429@gmail.com</div>
+      </div>
+      <div class="reveal" style="background:var(--glass);border:1px solid var(--gb);border-radius:var(--r);padding:1.2rem;text-align:center">
+        <i class="fas fa-clock" style="font-size:1.5rem;color:var(--s1);margin-bottom:.5rem;display:block"></i>
+        <div style="font-size:.72rem;color:var(--muted);margin-bottom:.2rem;font-family:'Tiro Devanagari Hindi',serif">कार्यालय समय</div>
+        <div style="font-size:.82rem;font-weight:700;font-family:'Tiro Devanagari Hindi',serif">सोम–शनि<br/>10:00 AM – 6:00 PM</div>
+      </div>
+    </div>
+
+    <!-- MAP EMBED -->
+    <div class="reveal" style="border-radius:var(--r);overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.5);border:2px solid rgba(255,107,0,.2)">
+      <!-- Leaflet Map - Works without API key -->
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+      <div id="leaflet-map" style="width:100%;height:420px;border-radius:var(--r);z-index:1"></div>
+      <script>
+        (function(){
+          var map = L.map('leaflet-map').setView([26.4290, 80.2850], 16);
+          L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+            attribution:'© OpenStreetMap',maxZoom:19
+          }).addTo(map);
+          var icon = L.divIcon({
+            html:'<div style="background:linear-gradient(135deg,#FF6B00,#D4AF37);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 4px 16px rgba(255,107,0,.6);border:3px solid #fff">🪷</div>',
+            iconSize:[36,36],iconAnchor:[18,18],popupAnchor:[0,-20],className:''
+          });
+          L.marker([26.4290, 80.2850], {icon:icon})
+            .addTo(map)
+            .bindPopup('<b style="color:#FF6B00;font-size:.9rem">🪷 आर्यन शुक्ला</b><br/><span style="font-size:.8rem">आईटी संयोजक, भाजपा</span><br/><span style="font-size:.75rem;color:#666">119/499, दर्शन पुरवा, कल्पी रोड<br/>कानपुर — 208012</span>')
+            .openPopup();
+        })();
+      </script>
+    </div>
+
+    <!-- NAVIGATE BUTTONS -->
+    <div class="reveal" style="display:flex;gap:1rem;justify-content:center;margin-top:1.5rem;flex-wrap:wrap">
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Darshan+Purwa+Kalpi+Road+Kanpur+208012" target="_blank" class="btn-s"><i class="fas fa-directions"></i> Google Maps में खोलें</a>
+      <a href="https://wa.me/919236175474?text=नमस्ते आर्यन जी, मैं आपके कार्यालय आना चाहता हूं।" target="_blank" class="btn-g"><i class="fab fa-whatsapp"></i> व्हाट्सऐप करें</a>
+      <a href="tel:+919236175474" class="btn-w"><i class="fas fa-phone"></i> कॉल करें</a>
+    </div>
+  </div>
+</section>
+
+<!-- POLL SECTION -->
+<section id="poll-section">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="reveal center">
+      <span class="sec-tag"><i class="fas fa-poll"></i> जनता की राय</span>
+      <h2 class="sec-h hindi">आपकी <span>राय</span></h2>
+      <div class="divider"></div>
+      <p class="sec-p hindi">डिजिटल भारत के निर्माण में आपकी राय सबसे महत्वपूर्ण है।</p>
+    </div>
+    <div class="poll-card reveal">
+      <div class="poll-q">आपके अनुसार उत्तर प्रदेश के विकास के लिए सबसे जरूरी क्या है?</div>
+      <label class="poll-opt"><input type="radio" name="poll" value="0"/><div class="poll-opt-label"><div class="poll-bar" style="width:45%"></div>💻 डिजिटल इंफ्रास्ट्रक्चर</div><span class="poll-pct">45%</span></label>
+      <label class="poll-opt"><input type="radio" name="poll" value="1"/><div class="poll-opt-label"><div class="poll-bar" style="width:28%"></div>🎓 शिक्षा और रोजगार</div><span class="poll-pct">28%</span></label>
+      <label class="poll-opt"><input type="radio" name="poll" value="2"/><div class="poll-opt-label"><div class="poll-bar" style="width:18%"></div>🏥 स्वास्थ्य सेवाएं</div><span class="poll-pct">18%</span></label>
+      <label class="poll-opt"><input type="radio" name="poll" value="3"/><div class="poll-opt-label"><div class="poll-bar" style="width:9%"></div>🛣️ सड़क और बुनियादी ढांचा</div><span class="poll-pct">9%</span></label>
+      <button class="poll-submit" onclick="submitPoll()">मत दें <i class="fas fa-check"></i></button>
+      <div class="poll-result" id="poll-result">✅ आपका मत दर्ज हो गया! धन्यवाद 🙏</div>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ── SCROLL INDICATOR in hero ── */
+(function(){
+  const hero=document.getElementById("hero");
+  if(hero){
+    const si=document.createElement("div");
+    si.className="scroll-ind";
+    si.innerHTML='<span>नीचे स्क्रॉल करें</span><i class="fas fa-chevron-down"></i>';
+    hero.appendChild(si);
+  }
+})();
+
+/* ── VISITOR COUNTER ── */
+(function(){
+  const heroText=document.querySelector(".hero-text");
+  if(heroText){
+    const vb=document.createElement("div");
+    vb.className="visitor-badge";
+    const count=Math.floor(Math.random()*500)+1200;
+    vb.innerHTML=`<span class="visitor-dot"></span><span>आज ${count.toLocaleString('en-IN')}+ लोग ऑनलाइन</span>`;
+    heroText.insertBefore(vb,heroText.firstChild);
+  }
+})();
+
+/* ── SLOGAN ROTATOR ── */
+(function(){
+  const slogans=["🇮🇳 सबका साथ, सबका विकास, सबका विश्वास","🪷 एक भारत, श्रेष्ठ भारत","💻 डिजिटल भारत, सशक्त भारत","🚀 युवा शक्ति, राष्ट्र शक्ति","⚡ आत्मनिर्भर भारत का संकल्प"];
+  const el=document.querySelector(".hero-slogan");
+  if(el){
+    const wrap=document.createElement("div");wrap.className="slogan-wrap";
+    const txt=document.createElement("div");txt.className="slogan-text";txt.textContent=slogans[0];
+    wrap.appendChild(txt);el.replaceWith(wrap);
+    let i=0;
+    setInterval(()=>{
+      i=(i+1)%slogans.length;
+      txt.style.animation="none";
+      requestAnimationFrame(()=>{txt.style.animation="";txt.textContent=slogans[i];});
+    },3000);
+  }
+})();
+
+/* ── NOTIFICATION BELL ── */
+(function(){
+  const nr=document.querySelector(".nav-right");
+  if(nr){
+    const nw=document.createElement("div");nw.className="notif-wrap";
+    nw.innerHTML=`<button class="notif-bell" id="notif-bell"><i class="fas fa-bell"></i><span class="notif-dot"></span></button>
+    <div class="notif-dropdown" id="notif-dd">
+      <div class="notif-item"><i class="fas fa-circle"></i>युवा शक्ति महासभा — 15 जून 2026</div>
+      <div class="notif-item"><i class="fas fa-circle"></i>डिजिटल बूथ कार्यशाला — 22 जून</div>
+      <div class="notif-item"><i class="fas fa-circle"></i>नया अपडेट: 500 बूथ डिजिटल</div>
+      <div class="notif-item"><i class="fas fa-circle"></i>स्वयंसेवक पंजीकरण खुला है</div>
+    </div>`;
+    nr.insertBefore(nw,nr.firstChild);
+    document.getElementById("notif-bell").addEventListener("click",e=>{
+      e.stopPropagation();
+      document.getElementById("notif-dd").classList.toggle("open");
+    });
+    document.addEventListener("click",()=>document.getElementById("notif-dd")?.classList.remove("open"));
+  }
+})();
+
+/* ── 3D TILT EFFECT ── */
+document.querySelectorAll(".sk-card").forEach(card=>{
+  card.addEventListener("mousemove",e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(600px) rotateY(${x*12}deg) rotateX(${-y*12}deg) translateY(-6px)`;
+  });
+  card.addEventListener("mouseleave",()=>card.style.transform="");
+});
+
+/* ── LIGHTBOX ── */
+const lbImgs=[
+  "WhatsApp Image 2026-05-21 at 15.55.16.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.18.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.19 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.19 (2).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.20.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.20 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.21.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.21 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.21 (2).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.22.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.22 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.23.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.23 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.23 (2).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.24.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.24 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.25.jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.25 (1).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.25 (2).jpeg",
+  "WhatsApp Image 2026-05-21 at 15.55.26.jpeg"
+];
+let lbIdx=0;
+const lbOv=document.getElementById("lb-overlay"),lbImgEl=document.getElementById("lb-img");
+function openLb(i){lbIdx=i;lbImgEl.src=lbImgs[i];lbOv.classList.add("open");}
+function closeLb(){lbOv.classList.remove("open");}
+document.getElementById("lb-close").onclick=closeLb;
+document.getElementById("lb-prev").onclick=()=>{lbIdx=(lbIdx-1+lbImgs.length)%lbImgs.length;lbImgEl.src=lbImgs[lbIdx];};
+document.getElementById("lb-next").onclick=()=>{lbIdx=(lbIdx+1)%lbImgs.length;lbImgEl.src=lbImgs[lbIdx];};
+lbOv.addEventListener("click",e=>{if(e.target===lbOv)closeLb();});
+document.querySelectorAll(".gal-item").forEach((item,i)=>item.addEventListener("click",()=>openLb(i)));
+document.addEventListener("keydown",e=>{
+  if(!lbOv.classList.contains("open"))return;
+  if(e.key==="ArrowRight"){lbIdx=(lbIdx+1)%lbImgs.length;lbImgEl.src=lbImgs[lbIdx];}
+  if(e.key==="ArrowLeft"){lbIdx=(lbIdx-1+lbImgs.length)%lbImgs.length;lbImgEl.src=lbImgs[lbIdx];}
+  if(e.key==="Escape")closeLb();
+});
+
+/* ── VIDEO MODAL ── */
+const vidModal=document.getElementById("vid-modal");
+const vidPlayer=document.getElementById("vid-player");
+document.getElementById("vid-modal-close").onclick=()=>{vidModal.classList.remove("open");vidPlayer.pause();vidPlayer.src="";};
+vidModal.addEventListener("click",e=>{if(e.target===vidModal){vidModal.classList.remove("open");vidPlayer.pause();vidPlayer.src="";}});
+document.querySelectorAll(".vid-card").forEach(card=>{
+  card.addEventListener("click",()=>{
+    const src=card.dataset.video;
+    vidPlayer.src=src;
+    vidModal.classList.add("open");
+    vidPlayer.play();
+  });
+});
+
+/* ── AI CHATBOT ── */
+const chatAnswers={
+  "कार्यक्रम":"📅 अगला बड़ा कार्यक्रम — युवा शक्ति महासभा, 15 जून 2026, कानपुर मैदान। पूरी जानकारी के लिए कार्यक्रम सेक्शन देखें।",
+  "सदस्य":"🪷 भाजपा सदस्य बनने के लिए स्वयंसेवक फॉर्म भरें या +91 9236175474 पर संपर्क करें।",
+  "संपर्क":"📞 मोबाइल: +91 9236175474\n📧 ईमेल: aryanshukla8429@gmail.com\n📍 भाजपा कार्यालय, सिविल लाइंस, कानपुर",
+  "डिजिटल":"💻 डिजिटल अभियान के तहत 500+ बूथ डिजिटल किए गए हैं। 25,000+ कार्यकर्ताओं को प्रशिक्षित किया गया है।",
+  "default":"🙏 आपके प्रश्न के लिए धन्यवाद! अधिक जानकारी के लिए +91 9236175474 पर संपर्क करें।"
+};
+function addMsg(text,type){
+  const msgs=document.getElementById("chat-msgs");
+  const d=document.createElement("div");d.className=`msg msg-${type}`;d.textContent=text;
+  msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;
+}
+function askBot(q){
+  addMsg(q,"user");
+  setTimeout(()=>{
+    const key=Object.keys(chatAnswers).find(k=>q.includes(k))||"default";
+    addMsg(chatAnswers[key],"bot");
+  },600);
+}
+function sendChat(){
+  const inp=document.getElementById("chat-input");
+  const val=inp.value.trim();if(!val)return;
+  addMsg(val,"user");inp.value="";
+  setTimeout(()=>{
+    const key=Object.keys(chatAnswers).find(k=>val.includes(k))||"default";
+    addMsg(chatAnswers[key],"bot");
+  },700);
+}
+document.getElementById("chat-toggle").addEventListener("click",()=>document.getElementById("chat-box").classList.toggle("open"));
+document.getElementById("chat-close").addEventListener("click",()=>document.getElementById("chat-box").classList.remove("open"));
+
+/* ── POLL ── */
+function submitPoll(){
+  const sel=document.querySelector('input[name="poll"]:checked');
+  if(!sel){alert("कृपया एक विकल्प चुनें");return;}
+  document.getElementById("poll-result").style.display="block";
+  document.querySelector(".poll-submit").disabled=true;
+  document.querySelector(".poll-submit").style.opacity=".5";
+}
+
+/* ── DARK/LIGHT MODE ── */
+document.getElementById("dark-btn").addEventListener("click",()=>{
+  document.body.classList.toggle("light-mode");
+  const icon=document.querySelector("#dark-btn i");
+  icon.className=document.body.classList.contains("light-mode")?"fas fa-moon":"fas fa-sun";
+});
+</script>
+</body>
+</html>
